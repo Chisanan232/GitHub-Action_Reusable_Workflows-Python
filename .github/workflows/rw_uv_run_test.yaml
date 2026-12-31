@@ -18,7 +18,7 @@
 #     * pre_test_script: Shell script or bash command to run before executing tests (optional).
 #     * max-parallel: Set the max-parallel jobs. Default: 0 (no limit)
 #     * python-versions: JSON array of Python versions to test against. Default: '["3.13"]'
-#     * operating-systems: JSON array of operating systems to test on. Default: '["ubuntu-latest", "ubuntu-22.04", "macos-latest", "macos-14"]'
+#     * operating-systems: JSON array of operating systems to test on. Default: '["ubuntu-latest", "ubuntu-22.04", "macos-latest", "macos-15"]'
 #     * handle-coverage-report: Enable to rename and upload pytest coverage reports. Default: true
 #     * keep_run_if_test_fail: Continue workflow execution even if tests fail. Default: false
 #
@@ -93,7 +93,7 @@ on:
         description: "JSON array of operating systems to test on."
         type: string
         required: false
-        default: '["ubuntu-latest", "ubuntu-22.04", "macos-latest", "macos-14"]'
+        default: '["ubuntu-latest", "ubuntu-22.04", "macos-latest", "macos-15"]'
       handle-coverage-report:
         description: "Enable to rename and upload pytest coverage reports."
         type: boolean
